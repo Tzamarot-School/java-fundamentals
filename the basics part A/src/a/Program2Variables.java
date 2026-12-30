@@ -13,5 +13,10 @@ public class Program2Variables {
         double price = 3.25;
         boolean isItLate = true;
         String name = "Dan";
+
+        // assignment examples
+        students = 30;
+        students += 5;
+        students++;
     }
 }

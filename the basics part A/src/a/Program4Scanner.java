@@ -6,7 +6,7 @@ public class Program4Scanner {
     public static void main(String[] args) {
 
         // Use Scanner for input when you need to get data from user
-        Scanner sc = new Scanner((System.in));
+        Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter your name: ");
         String fullName = sc.nextLine();

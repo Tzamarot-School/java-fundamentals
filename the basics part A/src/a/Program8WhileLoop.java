@@ -2,7 +2,7 @@ package a;
 
 import java.util.Scanner;
 
-public class Program7WhileLoop {
+public class Program8WhileLoop {
 
     public static void main(String[] args) {
         String password = "123";
